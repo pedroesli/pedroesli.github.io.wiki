@@ -1,1 +1,1 @@
-There are 3 ways to solve a problem, the correct one, the wrong one and the XGH, which is the same as the wrong one, but faster.
+There are 3 ways to solve a problem, the correct one, the wrong one, and the XGH, which is the same as the wrong one but faster.
